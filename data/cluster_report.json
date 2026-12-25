@@ -1,0 +1,68 @@
+{
+  "E. coli": {
+    "train_profiles": 113,
+    "test_profiles": 29,
+    "heldout_silhouette": 0.46150897863537393,
+    "centroids": {
+      "Pattern A": {
+        "Fluoroquinolones": 16.972549019607843,
+        "Third-generation cephalosporins": 9.366666666666665,
+        "Aminoglycosides": 7.084313725490194,
+        "Carbapenems": 0.031372549019607926
+      },
+      "Pattern C": {
+        "Fluoroquinolones": 38.935,
+        "Third-generation cephalosporins": 28.975,
+        "Aminoglycosides": 20.300000000000004,
+        "Carbapenems": 0.7200000000000001
+      },
+      "Pattern B": {
+        "Fluoroquinolones": 30.07857142857143,
+        "Third-generation cephalosporins": 16.761904761904763,
+        "Aminoglycosides": 12.657142857142857,
+        "Carbapenems": 0.06190476190476199
+      }
+    },
+    "train_years": [
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "test_year": 2020,
+    "k": 3
+  },
+  "K. pneumoniae": {
+    "train_profiles": 112,
+    "test_profiles": 29,
+    "heldout_silhouette": 0.5440419840468775,
+    "centroids": {
+      "Pattern B": {
+        "Fluoroquinolones": 49.09756097560975,
+        "Third-generation cephalosporins": 50.387804878048776,
+        "Aminoglycosides": 41.88292682926829,
+        "Carbapenems": 4.936585365853658
+      },
+      "Pattern A": {
+        "Fluoroquinolones": 17.219298245614038,
+        "Third-generation cephalosporins": 15.389473684210536,
+        "Aminoglycosides": 10.640350877192986,
+        "Carbapenems": 0.9649122807017534
+      },
+      "Pattern C": {
+        "Fluoroquinolones": 61.235714285714295,
+        "Third-generation cephalosporins": 64.99285714285713,
+        "Aminoglycosides": 49.05714285714286,
+        "Carbapenems": 38.30714285714286
+      }
+    },
+    "train_years": [
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "test_year": 2020,
+    "k": 3
+  }
+}

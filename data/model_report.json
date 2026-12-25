@@ -1,0 +1,43 @@
+{
+  "raw_rows": 1153,
+  "countries": 29,
+  "development_rows": 230,
+  "validation_rows": 230,
+  "refit_rows": 460,
+  "test_rows": 230,
+  "validation_year": 2019,
+  "test_year": 2020,
+  "best_ml_by_validation": "Ridge regression",
+  "selected_by_validation": "Persistence",
+  "validation": {
+    "Persistence": {
+      "mae": 2.2165217391304344,
+      "rmse": 3.8012812485311818
+    },
+    "Ridge regression": {
+      "mae": 2.25900234603148,
+      "rmse": 3.8629578740154344
+    },
+    "Random forest": {
+      "mae": 2.2902880101338745,
+      "rmse": 4.07133185350934
+    }
+  },
+  "test": {
+    "Persistence": {
+      "mae": 2.2082608695652173,
+      "rmse": 3.537199825949285
+    },
+    "Ridge regression": {
+      "mae": 2.347435292759213,
+      "rmse": 3.6122678514665805
+    },
+    "Random forest": {
+      "mae": 2.3557134284644095,
+      "rmse": 3.792200897211846
+    }
+  },
+  "ml_beats_baseline_on_test": false,
+  "seed": 42,
+  "scope": "Historical EARS-Net population-level invasive-isolate resistance percentages"
+}

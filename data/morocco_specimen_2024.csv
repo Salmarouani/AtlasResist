@@ -1,0 +1,76 @@
+country,year,pathogen,specimen,antibiotic,resistance_pct,specimen_total_isolates,source
+Morocco,2024,E. coli,Urinary isolates,Ampicillin,73,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Amoxicillin/clavulanate,52,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Cefotaxime,20,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Ceftriaxone,23,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Ceftazidime,25,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Cefepime,24,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Imipenem,3,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Ertapenem,4,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Ciprofloxacin,43,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Levofloxacin,42,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Gentamicin,13,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Amikacin,6,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Urinary isolates,Cotrimoxazole,44,5929,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Ampicillin,86,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Amoxicillin/clavulanate,65,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Cefotaxime,57,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Ceftriaxone,52,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Ceftazidime,53,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Cefepime,51,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Imipenem,10,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Ertapenem,17,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Ciprofloxacin,56,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Levofloxacin,54,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Gentamicin,31,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Amikacin,8,350,Figures 7b and 9b
+Morocco,2024,E. coli,Blood culture isolates,Cotrimoxazole,58,350,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Ampicillin,91,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Amoxicillin/clavulanate,76,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Cefotaxime,56,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Ceftriaxone,56,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Ceftazidime,60,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Cefepime,60,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Imipenem,9,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Ertapenem,16,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Ciprofloxacin,71,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Levofloxacin,69,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Gentamicin,31,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Amikacin,11,172,Figures 7b and 9b
+Morocco,2024,E. coli,Respiratory isolates,Cotrimoxazole,58,172,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Amoxicillin/clavulanate,69,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Cefotaxime,45,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Ceftriaxone,53,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Ceftazidime,55,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Cefepime,55,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Imipenem,25,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Ertapenem,29,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Ciprofloxacin,57,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Levofloxacin,57,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Gentamicin,40,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Amikacin,25,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Urinary isolates,Cotrimoxazole,54,2109,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Amoxicillin/clavulanate,87,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Cefotaxime,81,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Ceftriaxone,81,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Ceftazidime,81,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Cefepime,77,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Imipenem,38,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Ertapenem,43,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Ciprofloxacin,75,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Levofloxacin,75,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Gentamicin,66,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Amikacin,31,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Blood culture isolates,Cotrimoxazole,67,643,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Amoxicillin/clavulanate,72,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Cefotaxime,63,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Ceftriaxone,60,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Ceftazidime,59,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Cefepime,62,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Imipenem,29,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Ertapenem,35,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Ciprofloxacin,58,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Levofloxacin,57,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Gentamicin,47,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Amikacin,24,476,Figures 7b and 9b
+Morocco,2024,K. pneumoniae,Respiratory isolates,Cotrimoxazole,56,476,Figures 7b and 9b

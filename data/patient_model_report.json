@@ -1,0 +1,455 @@
+{
+  "schema": 3,
+  "source": "Stanford ARMD (Dryad 10.5061/dryad.jq2bvq8kp), user-supplied prepared subset from Misha-17/Data_Intelligence_Project",
+  "source_mode": "real_derived_clinical",
+  "source_hashes": {
+    "analytical.parquet": "3bcbf5978b7c8f5e34a8bd8089b9a16784d4edd6b8c40e792b9d9725fa481925",
+    "final_data_dictionary.csv": "756955716d7d0ec15379b3099cfa5904e2ba4e94a3413be52f0048ad1a9edf39"
+  },
+  "label_definition": "Resistance = 1 (source label 0); susceptibility = 0 (source label 1). Only measured binary outcomes; no imputation of untested drugs.",
+  "scope": "Adult urine isolates; E. coli or K. pneumoniae identified, before candidate susceptibility result. Hypothetical research only.",
+  "seed": 42,
+  "features": [
+    "age_group",
+    "organism",
+    "candidate",
+    "ward_profile",
+    "prior_antibiotic",
+    "prior_resistance"
+  ],
+  "selected": "Random forest",
+  "selected_by": "Lowest validation Brier score (resistance probability)",
+  "validation": {
+    "Organism + candidate prevalence": {
+      "brier": 0.11460380426735957,
+      "roc_auc": 0.7852593946393364,
+      "average_precision": 0.453629712132683,
+      "log_loss": 0.3704234219050528,
+      "balanced_accuracy_at_0_5": 0.552989449003517
+    },
+    "Logistic regression": {
+      "brier": 0.10832269367964346,
+      "roc_auc": 0.8238035987949022,
+      "average_precision": 0.5486277756780203,
+      "log_loss": 0.35258516408205154,
+      "balanced_accuracy_at_0_5": 0.6226484499992448
+    },
+    "Random forest": {
+      "brier": 0.10401978063937986,
+      "roc_auc": 0.8307616039466605,
+      "average_precision": 0.6001321107523376,
+      "log_loss": 0.34594138024120946,
+      "balanced_accuracy_at_0_5": 0.6334982810043721
+    }
+  },
+  "test": {
+    "Organism + candidate prevalence": {
+      "brier": 0.1158432187789967,
+      "roc_auc": 0.7894422823237051,
+      "average_precision": 0.46334301580843607,
+      "log_loss": 0.37268502006557114,
+      "balanced_accuracy_at_0_5": 0.551142792486988
+    },
+    "Logistic regression": {
+      "brier": 0.10937268389203657,
+      "roc_auc": 0.8273086367629465,
+      "average_precision": 0.5599801123032808,
+      "log_loss": 0.35462677623698524,
+      "balanced_accuracy_at_0_5": 0.6225723298199053
+    },
+    "Random forest": {
+      "brier": 0.10512524419689925,
+      "roc_auc": 0.8344630106230032,
+      "average_precision": 0.6093562773965128,
+      "log_loss": 0.34816158084236853,
+      "balanced_accuracy_at_0_5": 0.6368846839545135
+    }
+  },
+  "source_counts": {
+    "source_rows": 182487,
+    "source_patients": 15952,
+    "source_cultures": 28498,
+    "urine_rows": 153770,
+    "scope_rows": 124046,
+    "scope_patients": 10119,
+    "scope_cultures": 16433
+  },
+  "counts": {
+    "train": {
+      "rows": 74883,
+      "patients": 6063,
+      "cultures": 9917,
+      "resistant": 13935,
+      "prevalence": 0.18609030086935618
+    },
+    "validation": {
+      "rows": 24445,
+      "patients": 1997,
+      "cultures": 3245,
+      "resistant": 4265,
+      "prevalence": 0.17447330742483125
+    },
+    "refit": {
+      "rows": 99328,
+      "patients": 8060,
+      "cultures": 13162,
+      "resistant": 18200,
+      "prevalence": 0.18323131443298968
+    },
+    "test": {
+      "rows": 24718,
+      "patients": 2059,
+      "cultures": 3271,
+      "resistant": 4419,
+      "prevalence": 0.17877660004854762
+    }
+  },
+  "supported": {
+    "age_group": [
+      "18-24 years",
+      "25-34 years",
+      "35-44 years",
+      "45-54 years",
+      "55-64 years",
+      "65-74 years",
+      "75-84 years",
+      "85-89 years",
+      "above 90"
+    ],
+    "organism": [
+      "E. coli",
+      "K. pneumoniae"
+    ],
+    "candidate": [
+      "amoxicillin/clavulanate",
+      "ampicillin",
+      "cefazolin",
+      "cefepime",
+      "ceftriaxone",
+      "ciprofloxacin",
+      "gentamicin",
+      "piperacillin/tazobactam",
+      "trimethoprim/sulfamethoxazole"
+    ],
+    "ward_profile": [
+      "0000",
+      "0100",
+      "1000",
+      "1001",
+      "1010",
+      "1011"
+    ],
+    "prior_antibiotic": [
+      "1–30 days",
+      "31–90 days",
+      "91–365 days",
+      "Not recorded",
+      "Over 365 days"
+    ],
+    "prior_resistance": [
+      "1–30 days",
+      "31–90 days",
+      "91–365 days",
+      "Not recorded",
+      "Over 365 days"
+    ]
+  },
+  "support_cells": [
+    {
+      "organism": "E. coli",
+      "candidate": "amoxicillin/clavulanate",
+      "n": 6782,
+      "resistant": 534
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "ampicillin",
+      "n": 11343,
+      "resistant": 5299
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "cefazolin",
+      "n": 11221,
+      "resistant": 1494
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "cefepime",
+      "n": 3256,
+      "resistant": 138
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "ceftriaxone",
+      "n": 8845,
+      "resistant": 1038
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "ciprofloxacin",
+      "n": 11446,
+      "resistant": 2605
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "gentamicin",
+      "n": 11512,
+      "resistant": 1125
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "piperacillin/tazobactam",
+      "n": 9906,
+      "resistant": 198
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "trimethoprim/sulfamethoxazole",
+      "n": 11509,
+      "resistant": 3293
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "amoxicillin/clavulanate",
+      "n": 1192,
+      "resistant": 24
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "ampicillin",
+      "n": 1777,
+      "resistant": 1777
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "cefazolin",
+      "n": 1745,
+      "resistant": 119
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "cefepime",
+      "n": 469,
+      "resistant": 11
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "ceftriaxone",
+      "n": 1413,
+      "resistant": 99
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "ciprofloxacin",
+      "n": 1738,
+      "resistant": 117
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "gentamicin",
+      "n": 1777,
+      "resistant": 83
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "piperacillin/tazobactam",
+      "n": 1623,
+      "resistant": 21
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "trimethoprim/sulfamethoxazole",
+      "n": 1774,
+      "resistant": 225
+    }
+  ],
+  "ward_support": [
+    {
+      "profile": "0100",
+      "n": 47894
+    },
+    {
+      "profile": "1010",
+      "n": 31017
+    },
+    {
+      "profile": "1000",
+      "n": 16199
+    },
+    {
+      "profile": "0000",
+      "n": 2461
+    },
+    {
+      "profile": "1011",
+      "n": 969
+    },
+    {
+      "profile": "1001",
+      "n": 788
+    }
+  ],
+  "test_by_drug": [
+    {
+      "candidate": "amoxicillin/clavulanate",
+      "n": 1975,
+      "resistant": 123,
+      "brier": 0.05820436617421624,
+      "roc_auc": 0.6527902158071257,
+      "average_precision": 0.10378034983402336,
+      "log_loss": 0.23178322827268438,
+      "balanced_accuracy_at_0_5": 0.5
+    },
+    {
+      "candidate": "ampicillin",
+      "n": 3276,
+      "resistant": 1775,
+      "brier": 0.20472740493208322,
+      "roc_auc": 0.7218528492741928,
+      "average_precision": 0.7985117749662818,
+      "log_loss": 0.5943916024885211,
+      "balanced_accuracy_at_0_5": 0.700384344709161
+    },
+    {
+      "candidate": "cefazolin",
+      "n": 3228,
+      "resistant": 385,
+      "brier": 0.09322187412751211,
+      "roc_auc": 0.6914796424117564,
+      "average_precision": 0.33686366391363565,
+      "log_loss": 0.32928182326474376,
+      "balanced_accuracy_at_0_5": 0.577245547277204
+    },
+    {
+      "candidate": "cefepime",
+      "n": 912,
+      "resistant": 27,
+      "brier": 0.02859150883771413,
+      "roc_auc": 0.7554509311571459,
+      "average_precision": 0.2060605145219429,
+      "log_loss": 0.14239327795634896,
+      "balanced_accuracy_at_0_5": 0.5353421217827998
+    },
+    {
+      "candidate": "ceftriaxone",
+      "n": 2515,
+      "resistant": 272,
+      "brier": 0.08066223211437468,
+      "roc_auc": 0.7381862854370459,
+      "average_precision": 0.3887231303628949,
+      "log_loss": 0.2937762278373558,
+      "balanced_accuracy_at_0_5": 0.5909070047992446
+    },
+    {
+      "candidate": "ciprofloxacin",
+      "n": 3291,
+      "resistant": 619,
+      "brier": 0.11707504928363587,
+      "roc_auc": 0.7639404148085089,
+      "average_precision": 0.5485261662096841,
+      "log_loss": 0.39143913085536497,
+      "balanced_accuracy_at_0_5": 0.6734238510055817
+    },
+    {
+      "candidate": "gentamicin",
+      "n": 3322,
+      "resistant": 292,
+      "brier": 0.06617583226866564,
+      "roc_auc": 0.7120676793706768,
+      "average_precision": 0.36801126100220183,
+      "log_loss": 0.2531354850918461,
+      "balanced_accuracy_at_0_5": 0.6013167412631674
+    },
+    {
+      "candidate": "piperacillin/tazobactam",
+      "n": 2889,
+      "resistant": 44,
+      "brier": 0.015757200904694166,
+      "roc_auc": 0.6370027160888321,
+      "average_precision": 0.038174587501523145,
+      "log_loss": 0.0908211130299862,
+      "balanced_accuracy_at_0_5": 0.5
+    },
+    {
+      "candidate": "trimethoprim/sulfamethoxazole",
+      "n": 3310,
+      "resistant": 882,
+      "brier": 0.1910366614481883,
+      "roc_auc": 0.6113576677238716,
+      "average_precision": 0.3537629195676845,
+      "log_loss": 0.5672819108765066,
+      "balanced_accuracy_at_0_5": 0.5
+    }
+  ],
+  "test_by_organism": [
+    {
+      "organism": "E. coli",
+      "n": 21320,
+      "resistant": 3808,
+      "brier": 0.11323340546446799,
+      "roc_auc": 0.8113158480043456,
+      "average_precision": 0.5382793248788882,
+      "log_loss": 0.36901161530572635,
+      "balanced_accuracy_at_0_5": 0.598680592611645
+    },
+    {
+      "organism": "K. pneumoniae",
+      "n": 3398,
+      "resistant": 611,
+      "brier": 0.05425237832739805,
+      "roc_auc": 0.9392056995977935,
+      "average_precision": 0.8866123697441153,
+      "log_loss": 0.21734264771735726,
+      "balanced_accuracy_at_0_5": 0.8749842177000182
+    }
+  ],
+  "calibration": [
+    {
+      "n": 10660,
+      "mean_predicted": 0.07109730350026576,
+      "observed_rate": 0.04202626641651032
+    },
+    {
+      "n": 6597,
+      "mean_predicted": 0.12679143733270506,
+      "observed_rate": 0.11262695164468697
+    },
+    {
+      "n": 2851,
+      "mean_predicted": 0.2395271570634977,
+      "observed_rate": 0.26131182041388984
+    },
+    {
+      "n": 2458,
+      "mean_predicted": 0.35781305788186457,
+      "observed_rate": 0.38771358828315705
+    },
+    {
+      "n": 611,
+      "mean_predicted": 0.44696730692655096,
+      "observed_rate": 0.42716857610474634
+    },
+    {
+      "n": 298,
+      "mean_predicted": 0.5545946411463285,
+      "observed_rate": 0.5906040268456376
+    },
+    {
+      "n": 500,
+      "mean_predicted": 0.6531115761276763,
+      "observed_rate": 0.806
+    },
+    {
+      "n": 488,
+      "mean_predicted": 0.7433947532977384,
+      "observed_rate": 0.9016393442622951
+    },
+    {
+      "n": 233,
+      "mean_predicted": 0.8456781318962371,
+      "observed_rate": 0.9785407725321889
+    }
+  ],
+  "max_export_error": 3.3306690738754696e-16
+}

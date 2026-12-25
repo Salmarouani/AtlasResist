@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "source_mode": "synthetic",
+  "source": "Generated fictional UTI-like cases (seed 42). NOT clinical records and NOT real antibiotic labels.",
+  "label_definition": "Generated binary fictional outcome",
+  "scope": "Adult, urine culture research workflow; known organism; not a diagnosis or prescribing model.",
+  "seed": 42,
+  "features": [
+    "age_group",
+    "sex",
+    "setting",
+    "prior_antibiotic",
+    "prior_resistance",
+    "organism",
+    "candidate"
+  ],
+  "selected": "Logistic regression",
+  "selected_by": "Lowest validation Brier score",
+  "validation": {
+    "Organism + candidate prevalence": {
+      "brier": 0.21601521440304766,
+      "log_loss": 0.6224822221007038,
+      "roc_auc": 0.638257256869612,
+      "average_precision": 0.4796006254641663,
+      "balanced_accuracy_at_0_5": 0.5434065193965517
+    },
+    "Logistic regression": {
+      "brier": 0.20296794995627362,
+      "log_loss": 0.5916806906902522,
+      "roc_auc": 0.7023462755926724,
+      "average_precision": 0.5696082511982332,
+      "balanced_accuracy_at_0_5": 0.5913254310344828
+    },
+    "Random forest": {
+      "brier": 0.2062404992925189,
+      "log_loss": 0.5993847564574947,
+      "roc_auc": 0.6992461105872845,
+      "average_precision": 0.5624792250521496,
+      "balanced_accuracy_at_0_5": 0.5548558728448276
+    }
+  },
+  "test": {
+    "Organism + candidate prevalence": {
+      "brier": 0.21674499005768857,
+      "log_loss": 0.6240454914312449,
+      "roc_auc": 0.6303690369036903,
+      "average_precision": 0.45875404685512566,
+      "balanced_accuracy_at_0_5": 0.5299571133583947
+    },
+    "Logistic regression": {
+      "brier": 0.19943562256417435,
+      "log_loss": 0.5854423016899523,
+      "roc_auc": 0.7041795944300312,
+      "average_precision": 0.5682102511109914,
+      "balanced_accuracy_at_0_5": 0.6229999470535288
+    },
+    "Random forest": {
+      "brier": 0.20259535658131753,
+      "log_loss": 0.5921561098874166,
+      "roc_auc": 0.7021167999152855,
+      "average_precision": 0.555093926343311,
+      "balanced_accuracy_at_0_5": 0.5944882723566474
+    }
+  },
+  "counts": {
+    "train": {
+      "rows": 4320,
+      "cases": 1080,
+      "prevalence": 0.3300925925925926
+    },
+    "validation": {
+      "rows": 1440,
+      "cases": 360,
+      "prevalence": 0.35555555555555557
+    },
+    "refit": {
+      "rows": 5760,
+      "cases": 1440,
+      "prevalence": 0.33645833333333336
+    },
+    "test": {
+      "rows": 1440,
+      "cases": 360,
+      "prevalence": 0.3506944444444444
+    }
+  },
+  "supported": {
+    "age_group": [
+      "18–34",
+      "35–49",
+      "50–64",
+      "65–79",
+      "80+"
+    ],
+    "sex": [
+      "Female",
+      "Male",
+      "Not recorded"
+    ],
+    "setting": [
+      "Inpatient",
+      "Outpatient",
+      "Unknown"
+    ],
+    "prior_antibiotic": [
+      "No",
+      "Unknown",
+      "Yes"
+    ],
+    "prior_resistance": [
+      "No",
+      "Unknown",
+      "Yes"
+    ],
+    "organism": [
+      "E. coli",
+      "K. pneumoniae"
+    ],
+    "candidate": [
+      "Fictional option A",
+      "Fictional option B",
+      "Fictional option C",
+      "Fictional option D"
+    ]
+  },
+  "support_cells": [
+    {
+      "organism": "E. coli",
+      "candidate": "Fictional option A",
+      "n": 1117
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "Fictional option B",
+      "n": 1117
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "Fictional option C",
+      "n": 1117
+    },
+    {
+      "organism": "E. coli",
+      "candidate": "Fictional option D",
+      "n": 1117
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "Fictional option A",
+      "n": 323
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "Fictional option B",
+      "n": 323
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "Fictional option C",
+      "n": 323
+    },
+    {
+      "organism": "K. pneumoniae",
+      "candidate": "Fictional option D",
+      "n": 323
+    }
+  ],
+  "model": {
+    "kind": "logistic",
+    "categories": [
+      [
+        "18–34",
+        "35–49",
+        "50–64",
+        "65–79",
+        "80+"
+      ],
+      [
+        "Female",
+        "Male",
+        "Not recorded"
+      ],
+      [
+        "Inpatient",
+        "Outpatient",
+        "Unknown"
+      ],
+      [
+        "No",
+        "Unknown",
+        "Yes"
+      ],
+      [
+        "No",
+        "Unknown",
+        "Yes"
+      ],
+      [
+        "E. coli",
+        "K. pneumoniae"
+      ],
+      [
+        "Fictional option A",
+        "Fictional option B",
+        "Fictional option C",
+        "Fictional option D"
+      ]
+    ],
+    "coef": [
+      -0.3631090376111199,
+      -0.2974031043695402,
+      -0.04249176064236004,
+      0.051020425503761915,
+      0.5773263579051487,
+      -0.087683217117121,
+      -0.09465390817761896,
+      0.10768000608063083,
+      0.25576569426122103,
+      -0.20600030672188135,
+      -0.12442250675344858,
+      -0.14467462561540356,
+      -0.44180956715310327,
+      0.5118270735543967,
+      -0.29281088422297563,
+      -0.4317369358437458,
+      0.6498907008526134,
+      -0.3905322402464363,
+      0.3158751210323282,
+      -0.4433374673670485,
+      0.1522140976682157,
+      -0.35336577878027114,
+      0.5698320292649909
+    ],
+    "intercept": -0.07947168884022385
+  },
+  "max_export_error": 2.220446049250313e-16
+}

@@ -1,0 +1,49 @@
+country,year,pathogen,group,age,resistance_pct,source,scope
+Morocco,2024,E. coli,Penicillins,0–14 years,75,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Penicillins,15–40 years,72,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Penicillins,41–60 years,74,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Penicillins,Over 60 years,74,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Third-generation cephalosporins,0–14 years,28,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Third-generation cephalosporins,15–40 years,27,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Third-generation cephalosporins,41–60 years,30,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Third-generation cephalosporins,Over 60 years,31,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Aminoglycosides,0–14 years,19,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Aminoglycosides,15–40 years,17,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Aminoglycosides,41–60 years,20,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Aminoglycosides,Over 60 years,21,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Carbapenems,0–14 years,8,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Carbapenems,15–40 years,6,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Carbapenems,41–60 years,7,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Carbapenems,Over 60 years,6,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Fluoroquinolones,0–14 years,32,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Fluoroquinolones,15–40 years,37,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Fluoroquinolones,41–60 years,46,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Fluoroquinolones,Over 60 years,53,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Cotrimoxazole,0–14 years,46,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Cotrimoxazole,15–40 years,40,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Cotrimoxazole,41–60 years,44,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,E. coli,Cotrimoxazole,Over 60 years,47,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Penicillins,0–14 years,97,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Penicillins,15–40 years,96,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Penicillins,41–60 years,95,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Penicillins,Over 60 years,94,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Third-generation cephalosporins,0–14 years,78,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Third-generation cephalosporins,15–40 years,66,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Third-generation cephalosporins,41–60 years,62,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Third-generation cephalosporins,Over 60 years,61,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Aminoglycosides,0–14 years,65,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Aminoglycosides,15–40 years,54,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Aminoglycosides,41–60 years,50,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Aminoglycosides,Over 60 years,49,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Carbapenems,0–14 years,34,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Carbapenems,15–40 years,41,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Carbapenems,41–60 years,33,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Carbapenems,Over 60 years,36,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Fluoroquinolones,0–14 years,67,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Fluoroquinolones,15–40 years,66,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Fluoroquinolones,41–60 years,63,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Fluoroquinolones,Over 60 years,64,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Cotrimoxazole,0–14 years,64,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Cotrimoxazole,15–40 years,60,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Cotrimoxazole,41–60 years,59,"Tables 2–3, all specimen types",Age stratum
+Morocco,2024,K. pneumoniae,Cotrimoxazole,Over 60 years,55,"Tables 2–3, all specimen types",Age stratum

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+runtime/
+.pytest_cache/
+.DS_Store
+private_data/
+clinical_data/
+*.sqlite3
+*.sqlite
+.env
+.streamlit/secrets.toml
